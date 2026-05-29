@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!-- Open Graph / Social Media Preview Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PORTFOLIO">
+  <meta property="og:description" content="TRUST THE PROCCESS">
+  <meta property="og:image" content="./assets/profile.jpg">
+  
+  <!-- Twitter Card Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="PORTFOLIO">
+  <meta property="twitter:description" content="TRUST THE PROCCESS">
+  <meta property="twitter:image" content="./assets/profile.jpg">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <link rel="stylesheet" href="css/components/nav.css">
+  <link rel="stylesheet" href="css/components/home.css">
+  <link rel="stylesheet" href="css/components/about.css">
+  <link rel="stylesheet" href="css/components/skills.css">
+  <link rel="stylesheet" href="css/components/projects.css">
+  <link rel="stylesheet" href="css/components/contact.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+</head>
+<body>
+
+  <!-- Main Portfolio Content -->
+  <!-- Your original sections are kept below -->
+
+
+
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo" id="nav-logo">YN<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-edit-btn" onclick="openEdit()">✏️ Edit Portfolio</button>
+</nav>
+
+<!-- ========== HOME ========== -->
+<section id="home">
+  <div class="s-inner">
+    <div class="home-glow"></div>
+    <div class="home-wrap">
+      <div class="home-left">
+        <div class="badge">Available for Opportunities</div>
+        <h1 class="home-title">
+          <div class="t-dim">Hello, I'm</div>
+          <div class="t-main" id="disp-name">Your Name</div>
+          <div class="t-acc" id="disp-role">Developer.</div>
+        </h1>
+        <p class="home-bio" id="disp-tagline">A passionate web developer crafting clean and interactive digital experiences. I build responsive, modern web applications with the latest technologies.</p>
+        <div>
+          <a href="#projects" class="btn-p">View My Work</a>
+          <a href="#contact" class="btn-g">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="profile-card reveal">
+        <div class="profile-pic-wrap">
+          <img id="disp-profile-img" src="" alt="" style="display:none;">
+          <span class="profile-initials" id="disp-initials">YN</span>
+        </div>
+        <div class="profile-name" id="disp-card-name">Your Name</div>
+        <div class="profile-role" id="disp-card-role">Frontend Developer</div>
+        <div class="profile-info">
+          <div class="pinfo-row"><div class="pinfo-icon">📍</div><span id="disp-location">Cagayan de Oro, PH</span></div>
+          <div class="pinfo-row"><div class="pinfo-icon">📧</div><span id="disp-email">your@email.com</span></div>
+          <div class="pinfo-row"><div class="pinfo-icon">📱</div><span id="disp-phone">+63 900 000 0000</span></div>
+          <div class="pinfo-row"><div class="pinfo-icon">🌐</div><span id="disp-website">github.com/yourname</span></div>
+        </div>
+        <div class="stats-row">
+          <div class="stat"><span class="stat-n" id="disp-stat1">0</span><span class="stat-l">Projects</span></div>
+          <div class="stat"><span class="stat-n" id="disp-stat2">0</span><span class="stat-l">Skills</span></div>
+          <div class="stat"><span class="stat-n" id="disp-stat3">0</span><span class="stat-l">Certs</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ========== ABOUT ========== -->
+<section id="about">
+  <div class="s-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img id="disp-about-img" src="" alt="" style="display:none;">
+        <span id="about-img-placeholder">🧑‍💻</span>
+      </div>
+      <div>
+        <div class="s-tag"><span></span>Who I Am</div>
+        <h2 class="s-title reveal">About Me</h2>
+        <p class="about-text reveal" id="disp-about1">I'm a dedicated web developer with a strong passion for creating beautiful, functional websites. I enjoy turning complex problems into simple, elegant solutions.</p>
+        <p class="about-text reveal" id="disp-about2">When I'm not coding, I'm constantly learning new technologies and exploring creative design ideas to improve my craft.</p>
+        <div class="about-highlights reveal">
+          <div class="hl-item">
+            <div class="hl-icon">🎓</div>
+            <div><div class="hl-label" id="disp-edu">Bachelor of Science in Computer Science</div><div class="hl-val" id="disp-school">Your University · 2025</div></div>
+          </div>
+          <div class="hl-item">
+            <div class="hl-icon">📍</div>
+            <div><div class="hl-label" id="disp-loc2">Cagayan de Oro, Philippines</div><div class="hl-val">Based in Mindanao</div></div>
+          </div>
+          <div class="hl-item">
+            <div class="hl-icon">💼</div>
+            <div><div class="hl-label" id="disp-avail">Open to freelance &amp; full-time roles</div><div class="hl-val">Availability Status</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills">
+  <div class="s-inner">
+    <div class="s-tag"><span></span>What I Know</div>
+    <h2 class="s-title reveal">My Skills</h2>
+    <p style="font-size:15px;color:var(--muted);max-width:480px;margin-bottom:44px;" class="reveal">Technologies and tools I use to bring ideas to life.</p>
+    <div class="skills-grid" id="skills-grid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects">
+  <div class="s-inner">
+    <div class="s-tag"><span></span>What I've Built</div>
+    <h2 class="s-title reveal">Projects</h2>
+    <p style="font-size:15px;color:var(--muted);max-width:480px;margin-bottom:44px;" class="reveal">A showcase of my work — click to visit live or view code.</p>
+    <div class="projects-grid" id="projects-grid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact">
+  <div class="s-inner">
+    <div class="s-tag"><span></span>Get In Touch</div>
+    <h2 class="s-title reveal">Contact Me</h2>
+    <div class="contact-wrap">
+      <!-- Left: Info -->
+      <div>
+        <p class="about-text reveal">I'm open to new opportunities, collaborations, and freelance work. Feel free to reach out — I'll get back to you as soon as possible!</p>
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <div><div class="contact-label">Email</div><div class="contact-val"><a id="contact-email-link" href="mailto:your@email.com">your@email.com</a></div></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📱</div>
+            <div><div class="contact-label">Phone</div><div class="contact-val" id="contact-phone-disp">+63 900 000 0000</div></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <div><div class="contact-label">Location</div><div class="contact-val" id="contact-loc-disp">Cagayan de Oro, Philippines</div></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🌐</div>
+            <div><div class="contact-label">Website / GitHub</div><div class="contact-val"><a id="contact-web-link" href="#" target="_blank">github.com/yourname</a></div></div>
+          </div>
+        </div>
+        <div class="social-row reveal" id="social-row" style="margin-top:20px;"></div>
+      </div>
+      <!-- Right: Form -->
+      <div class="contact-form reveal">
+        <div class="cf-title">Send a Message</div>
+        <div class="cf-sub">Fill out the form and I'll respond soon.</div>
+        <div class="cf-row2">
+          <div class="cf-group">
+            <label class="cf-label">Your Name</label>
+            <input class="cf-input" id="cf-sender-name" placeholder="Aljomay Dimaporo">
+          </div>
+          <div class="cf-group">
+            <label class="cf-label">Your Email</label>
+            <input class="cf-input" id="cf-sender-email" placeholder="JDIMAPORO339@GMAIL.COM">
+          </div>
+        </div>
+        <div class="cf-group">
+          <label class="cf-label">Subject</label>
+          <input class="cf-input" id="cf-subject" placeholder="Project collaboration, job offer...">
+        </div>
+        <div class="cf-group">
+          <label class="cf-label">Message</label>
+          <textarea class="cf-textarea" id="cf-message" placeholder="Hi! I'd like to discuss..."></textarea>
+        </div>
+        <button class="cf-submit" onclick="submitContactForm()">📨 Send Message</button>
+        <div class="cf-success" id="cf-success">✅ Thanks! Your message has been noted. I'll be in touch soon.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-logo" id="foot-logo">YN<span>.</span></div>
+  <p>© 2025 <span id="foot-name">Your Name</span> — Built with HTML, CSS &amp; JavaScript</p>
+  <div class="foot-socials" id="foot-socials"></div>
+  <p style="color:var(--blue-glow);font-size:12px;">🇵🇭 Philippines</p>
+</footer>
+
+<!-- ========== EDIT OVERLAY ========== -->
+<div id="edit-overlay" onclick="overlayClick(event)">
+  <div id="edit-panel">
+    <div class="ep-header">
+      <span class="ep-title">✏️ Edit Portfolio</span>
+      <button class="ep-close" onclick="closeEdit()">✕</button>
+    </div>
+
+    <div class="persist-badge">💾 Auto-saved to browser storage</div>
+
+    <div class="ep-tabs">
+      <button class="ep-tab active" onclick="switchTab('profile',this)">Profile</button>
+      <button class="ep-tab" onclick="switchTab('about',this)">About</button>
+      <button class="ep-tab" onclick="switchTab('skills',this)">Skills</button>
+      <button class="ep-tab" onclick="switchTab('projects',this)">Projects</button>
+      <button class="ep-tab" onclick="switchTab('contact',this)">Contact</button>
+    </div>
+
+    <!-- PROFILE TAB -->
+    <div class="ep-pane active" id="tab-profile">
+      <span class="ep-label">Profile Photo</span>
+      <div class="photo-upload-area" id="profile-upload-area">
+        <input type="file" accept="image/*" id="profile-file-input" onchange="handleProfilePhoto(event)">
+        <div class="photo-preview" id="profile-preview">
+          <img id="ep-profile-img" src="" style="display:none;">
+          <span id="ep-profile-ph">🧑</span>
+        </div>
+        <div class="upload-hint">Click to upload your photo<br><span style="font-size:10px;opacity:.6;">JPG, PNG, WEBP supported</span></div>
+      </div>
+      <span class="ep-label">Full Name</span>
+      <input class="ep-input" id="ep-name" placeholder="Your Full Name" value="Your Name">
+      <span class="ep-label">Role / Title</span>
+      <input class="ep-input" id="ep-role" placeholder="e.g. Frontend Developer" value="Developer">
+      <span class="ep-label">Tagline / Bio (Home page)</span>
+      <textarea class="ep-textarea" id="ep-tagline">A passionate web developer crafting clean and interactive digital experiences. I build responsive, modern web applications with the latest technologies.</textarea>
+      <div class="ep-row2">
+        <div>
+          <span class="ep-label">Location</span>
+          <input class="ep-input" id="ep-location" placeholder="City, Country" value="Cagayan de Oro, PH">
+        </div>
+        <div>
+          <span class="ep-label">Phone</span>
+          <input class="ep-input" id="ep-phone" placeholder="+63 900 000 0000" value="+63 900 000 0000">
+        </div>
+      </div>
+      <span class="ep-label">Email</span>
+      <input class="ep-input" id="ep-email" placeholder="your@email.com" value="your@email.com">
+      <span class="ep-label">Website / GitHub</span>
+      <input class="ep-input" id="ep-website" placeholder="github.com/yourname" value="github.com/yourname">
+      <button class="save-btn" onclick="saveProfile()">Save Profile</button>
+    </div>
+
+    <!-- ABOUT TAB -->
+    <div class="ep-pane" id="tab-about">
+      <span class="ep-label">About Photo</span>
+      <div class="photo-upload-area" id="about-upload-area">
+        <input type="file" accept="image/*" id="about-file-input" onchange="handleAboutPhoto(event)">
+        <div class="photo-preview" id="about-preview">
+          <img id="ep-about-img" src="" style="display:none;">
+          <span id="ep-about-ph">🧑‍💻</span>
+        </div>
+        <div class="upload-hint">Click to upload a photo for About section</div>
+      </div>
+      <span class="ep-label">Paragraph 1</span>
+      <textarea class="ep-textarea" id="ep-about1">I'm a dedicated web developer with a strong passion for creating beautiful, functional websites. I enjoy turning complex problems into simple, elegant solutions.</textarea>
+      <span class="ep-label">Paragraph 2</span>
+      <textarea class="ep-textarea" id="ep-about2">When I'm not coding, I'm constantly learning new technologies and exploring creative design ideas to improve my craft.</textarea>
+      <span class="ep-label">Degree / Course</span>
+      <input class="ep-input" id="ep-edu" value="Bachelor of Science in Computer Science">
+      <span class="ep-label">School &amp; Year</span>
+      <input class="ep-input" id="ep-school" value="Your University · 2025">
+      <span class="ep-label">Availability</span>
+      <input class="ep-input" id="ep-avail" value="Open to freelance & full-time roles">
+      <button class="save-btn" onclick="saveAbout()">Save About</button>
+    </div>
+
+    <!-- SKILLS TAB -->
+    <div class="ep-pane" id="tab-skills">
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Add your skills below. Emoji + name + proficiency level.</p>
+      <div id="skill-editor-list"></div>
+      <button class="add-btn" onclick="addSkillEditor()">+ Add Skill</button>
+      <button class="save-btn" onclick="saveSkills()">Save Skills</button>
+    </div>
+
+    <!-- PROJECTS TAB -->
+    <div class="ep-pane" id="tab-projects">
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Add your projects with images and links.</p>
+      <div id="proj-editor-list"></div>
+      <button class="add-btn" onclick="addProjectEditor()">+ Add Project</button>
+      <button class="save-btn" onclick="saveProjects()">Save Projects</button>
+    </div>
+
+
+    <!-- CONTACT TAB -->
+    <div class="ep-pane" id="tab-contact">
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Manage your social media links shown in the Contact section and footer.</p>
+      <div id="social-editor-list"></div>
+      <button class="add-btn" onclick="addSocialEditor()">+ Add Social Link</button>
+      <button class="save-btn" onclick="saveSocials()">Save Socials</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
